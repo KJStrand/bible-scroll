@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+<radialGradient id="bg" cx="50%" cy="35%" r="75%"><stop offset="0" stop-color="#1d2233"/><stop offset="1" stop-color="#07080c"/></radialGradient>
+<radialGradient id="core" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff7dc"/><stop offset=".45" stop-color="#f4d27a"/><stop offset="1" stop-color="#f4d27a" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="512" height="512" fill="url(#bg)"/>
+<circle cx="256" cy="256" r="96" fill="url(#core)" opacity=".55"/>
+<g><path d="M261.9 106.1 A150 150 0 0 1 325.8 123.3" stroke="#2ec4b6" stroke-width="34" stroke-linecap="round" fill="none"/><path d="M336.0 129.1 A150 150 0 0 1 382.9 176.0" stroke="#c2416b" stroke-width="34" stroke-linecap="round" fill="none"/><path d="M388.7 186.2 A150 150 0 0 1 405.9 250.1" stroke="#ef4444" stroke-width="34" stroke-linecap="round" fill="none"/><path d="M405.9 261.9 A150 150 0 0 1 388.7 325.8" stroke="#d6a96a" stroke-width="34" stroke-linecap="round" fill="none"/><path d="M382.9 336.0 A150 150 0 0 1 336.0 382.9" stroke="#4caf6a" stroke-width="34" stroke-linecap="round" fill="none"/><path d="M325.8 388.7 A150 150 0 0 1 261.9 405.9" stroke="#9b7bf2" stroke-width="34" stroke-linecap="round" fill="none"/><path d="M250.1 405.9 A150 150 0 0 1 186.2 388.7" stroke="#94a3b8" stroke-width="34" stroke-linecap="round" fill="none"/><path d="M176.0 382.9 A150 150 0 0 1 129.1 336.0" stroke="#7cc4fa" stroke-width="34" stroke-linecap="round" fill="none"/><path d="M123.3 325.8 A150 150 0 0 1 106.1 261.9" stroke="#f5d90a" stroke-width="34" stroke-linecap="round" fill="none"/><path d="M106.1 250.1 A150 150 0 0 1 123.3 186.2" stroke="#fb8c3c" stroke-width="34" stroke-linecap="round" fill="none"/><path d="M129.1 176.0 A150 150 0 0 1 176.0 129.1" stroke="#e8a93b" stroke-width="34" stroke-linecap="round" fill="none"/><path d="M186.2 123.3 A150 150 0 0 1 250.1 106.1" stroke="#e9eef5" stroke-width="34" stroke-linecap="round" fill="none"/></g>
+<path d="M256 206 L268 244 L306 256 L268 268 L256 306 L244 268 L206 256 L244 244 Z" fill="#fff7dc"/>
+</svg>
